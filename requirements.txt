@@ -1,0 +1,13 @@
+streamlit
+langchain==0.2.16
+langchain-openai==0.1.23
+langchain-community==0.2.10
+openai==1.109.1
+faiss-cpu
+tiktoken
+tavily-python
+wikipedia
+arxiv
+pypdf
+python-dotenv
+
